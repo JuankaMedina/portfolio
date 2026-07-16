@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es" data-tema="noche" data-perfil="hombre">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de privacidad · Juanka Medina</title>
+  <meta name="description" content="Política de privacidad del sitio web de Juan Carlos López Medina.">
+  <meta name="robots" content="noindex, follow">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet">
+
+  <style>
+    /* Subconjunto del sistema de diseño "Flujo Latente" de la web principal */
+    :root {
+      --amarillo: #F5D90A;
+      --acento: var(--amarillo);
+      --ink: #0A0A0F;
+      --paper: #F4F5F7;
+      --f-display: "Space Grotesk", system-ui, sans-serif;
+      --f-cuerpo: "Inter", system-ui, sans-serif;
+      --r: 16px;
+    }
+
+    /* Acento del perfil por defecto, igual que en la web principal */
+    html[data-perfil="hombre"] { --acento: #4D7CFF; }
+
+    html[data-tema="noche"] {
+      --fondo: var(--ink);
+      --fondo-elev: #14151C;
+      --glass-borde: rgba(255, 255, 255, .09);
+      --texto: #ECECEF;
+      --muted: #9A9AA6;
+      --linea: rgba(255, 255, 255, .10);
+      --acento-texto: var(--acento);
+      color-scheme: dark;
+    }
+
+    html[data-tema="dia"] {
+      --fondo: var(--paper);
+      --fondo-elev: #FFFFFF;
+      --glass-borde: rgba(10, 10, 15, .10);
+      --texto: #14151C;
+      --muted: #585966;
+      --linea: rgba(10, 10, 15, .12);
+      --acento-texto: color-mix(in srgb, var(--acento) 72%, #000);
+      color-scheme: light;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body { font-family: var(--f-cuerpo); background: var(--fondo); color: var(--texto); line-height: 1.65; }
+
+    .cabecera { display: flex; align-items: center; justify-content: space-between; padding: 1rem 1.5rem; border-bottom: 1px solid var(--linea); }
+    .logo { display: inline-flex; align-items: center; gap: .5rem; font-family: var(--f-display); font-weight: 700; color: var(--texto); text-decoration: none; }
+    .logo__punto { width: .6rem; height: .6rem; border-radius: 50%; background: var(--acento); display: inline-block; }
+    .volver { color: var(--acento-texto); text-decoration: none; font-size: .95rem; }
+    .volver:hover { text-decoration: underline; }
+
+    main { max-width: 760px; margin: 0 auto; padding: 3rem 1.5rem 4rem; }
+    h1 { font-family: var(--f-display); font-size: clamp(1.8rem, 4vw, 2.4rem); margin-bottom: .5rem; }
+    .actualizado { color: var(--muted); font-size: .9rem; margin-bottom: 2.5rem; }
+    h2 { font-family: var(--f-display); font-size: 1.25rem; margin: 2.2rem 0 .8rem; padding-top: 1.2rem; border-top: 1px solid var(--linea); }
+    h3 { font-family: var(--f-display); font-size: 1.05rem; margin: 1.4rem 0 .5rem; }
+    p, li { color: var(--texto); margin-bottom: .8rem; }
+    ul, ol { padding-left: 1.4rem; margin-bottom: 1rem; }
+    a { color: var(--acento-texto); }
+    strong { font-weight: 600; }
+
+    .tarjeta { background: var(--fondo-elev); border: 1px solid var(--glass-borde); border-radius: var(--r); padding: 1.2rem 1.4rem; margin: 1rem 0 1.5rem; }
+    .tarjeta p { margin-bottom: .35rem; }
+
+    .pie { border-top: 1px solid var(--linea); padding: 1.2rem 1.5rem; display: flex; flex-wrap: wrap; gap: .8rem 1.5rem; justify-content: space-between; color: var(--muted); font-size: .9rem; }
+    .pie a { color: var(--muted); }
+  </style>
+</head>
+
+<body>
+  <header class="cabecera">
+    <a class="logo" href="index.html"><span class="logo__punto"></span> Juanka Medina</a>
+    <a class="volver" href="index.html">← Volver a la web</a>
+  </header>
+
+  <main>
+    <h1>Política de privacidad</h1>
+    <p class="actualizado">Última actualización: 16/07/2026</p>
+
+    <p>De conformidad con lo dispuesto en el Reglamento General de Protección de Datos (UE) 2016/679 (RGPD) y
+      en la Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales
+      (LOPDGDD), mediante la aceptación de la presente Política de Privacidad el USUARIO presta su
+      consentimiento informado, expreso, libre e inequívoco para el tratamiento de los datos personales que
+      proporcione a través de este sitio web (en adelante, el SITIO WEB), cuyo responsable es:</p>
+
+    <div class="tarjeta">
+      <p><strong>Responsable del tratamiento:</strong> Juan Carlos López Medina</p>
+      <p><strong>NIF:</strong> 18109110Z</p>
+      <p><strong>Domicilio:</strong> Adra (Almería), C.P. 04770, España</p>
+      <p><strong>Correo electrónico:</strong> <a href="mailto:juanka3666@gmail.com">juanka3666@gmail.com</a></p>
+    </div>
+
+    <p>La presente Política de Privacidad es válida únicamente para los datos de carácter personal obtenidos
+      en el SITIO WEB, y no es aplicable a la información recabada por terceros en otras páginas web, incluso
+      si éstas se encuentran enlazadas desde el SITIO WEB.</p>
+    <p>Con ello manifiesto mi compromiso de mantener y garantizar las relaciones profesionales de forma
+      segura, protegiendo los datos personales y garantizando el derecho a la privacidad de cada uno de los
+      usuarios de este sitio web.</p>
+
+    <h2>1. ¿Qué son los datos personales?</h2>
+    <p>Los datos de carácter personal son cualquier información relativa a una persona física identificada o
+      identificable que nos facilita cuando visita el SITIO WEB; en este caso, cuando utiliza el formulario de
+      contacto: nombre, correo electrónico y el contenido del mensaje.</p>
+    <p>Adicionalmente, cuando el usuario visita el SITIO WEB, determinada información puede almacenarse
+      automáticamente por motivos técnicos, como la dirección IP asignada por su proveedor de acceso a
+      Internet.</p>
+
+    <h2>2. Finalidad, legitimación, categoría de los datos, menores y conservación</h2>
+
+    <h3>2.1 Finalidad</h3>
+    <p>Los datos recabados a través del formulario de contacto se tratan con las siguientes finalidades:</p>
+    <ul>
+      <li>Atender y dar respuesta a las dudas, consultas o solicitudes planteadas por el USUARIO.</li>
+      <li>Gestionar, en su caso, la relación profesional o precontractual que pudiera derivarse.</li>
+    </ul>
+    <p>Los campos marcados como obligatorios son imprescindibles para atender la solicitud. No se envían
+      comunicaciones comerciales no solicitadas, no se elaboran perfiles y no se toman decisiones
+      automatizadas con los datos facilitados. En ningún caso se hará un uso distinto de la finalidad para la
+      que los datos fueron recabados.</p>
+
+    <h3>2.2 Menores de edad</h3>
+    <p>Este SITIO WEB no está dirigido a menores de catorce años. Los menores de 14 años no deben remitir
+      datos personales sin el consentimiento de sus padres o tutores. Si el responsable tiene constancia de
+      haber recibido datos de un menor de 14 años sin dicho consentimiento, procederá a su supresión.</p>
+
+    <h3>2.3 Legitimación</h3>
+    <p>La base jurídica del tratamiento es el <strong>consentimiento del interesado</strong> (art. 6.1.a
+      RGPD), prestado al enviar voluntariamente el formulario, y, en su caso, la <strong>aplicación de
+      medidas precontractuales</strong> a petición del interesado (art. 6.1.b RGPD). El USUARIO puede retirar
+      su consentimiento en cualquier momento, sin efecto retroactivo.</p>
+
+    <h3>2.4 Categoría de los datos</h3>
+    <p>Los datos recabados no son categorías especiales de datos: se trata únicamente de datos
+      identificativos y de contacto.</p>
+
+    <h3>2.5 Tiempo de conservación</h3>
+    <p>Los datos se conservarán durante el tiempo necesario para atender la solicitud y, como máximo, durante
+      un año desde el último contacto, salvo que se inicie una relación contractual o exista obligación legal
+      de conservación, o hasta que el USUARIO solicite su supresión.</p>
+
+    <h3>2.6 Exactitud y veracidad de los datos</h3>
+    <p>El USUARIO es el único responsable de la veracidad y exactitud de los datos que remita, y debe aportar
+      información completa y correcta en el formulario de contacto, eximiendo al responsable de cualquier
+      responsabilidad al respecto.</p>
+
+    <h2>3. Cumplimiento de la normativa de aplicación</h2>
+    <p>Juan Carlos López Medina cumple con las directrices del RGPD y de la LOPDGDD, así como con la Ley
+      34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico
+      (LSSI-CE), y solicitará el consentimiento del USUARIO para cualquier tratamiento no cubierto por esta
+      política.</p>
+
+    <h2>4. Medidas de seguridad y privacidad desde el diseño y por defecto</h2>
+    <p>Se han implantado las medidas de seguridad técnicas y organizativas necesarias para garantizar la
+      seguridad de los datos de carácter personal y evitar su alteración, pérdida, tratamiento y/o acceso no
+      autorizado, habida cuenta del estado de la tecnología, la naturaleza de los datos almacenados y los
+      riesgos a que están expuestos, de conformidad con el RGPD.</p>
+    <p><strong>Servidor seguro (SSL):</strong> este sitio web utiliza certificado SSL, de modo que la
+      comunicación entre el navegador del USUARIO y el servidor se realiza mediante el protocolo HTTPS a
+      través de una conexión cifrada. Los datos remitidos no pueden ser leídos por terceros durante su
+      transmisión.</p>
+
+    <h2>5. Ejercicio de derechos</h2>
+    <p>Las personas que hayan facilitado sus datos a través del SITIO WEB pueden ejercitar gratuitamente sus
+      derechos de <strong>acceso, rectificación, supresión, limitación del tratamiento, oposición y
+      portabilidad</strong>, así como a no ser objeto de decisiones basadas únicamente en el tratamiento
+      automatizado de sus datos.</p>
+    <p>Para ello, deberán dirigir una comunicación con la referencia «Protección de datos», especificando sus
+      datos, acreditando su identidad y los motivos de su solicitud, al correo electrónico
+      <a href="mailto:juanka3666@gmail.com">juanka3666@gmail.com</a> o al domicilio indicado en el encabezado.</p>
+    <p>Asimismo, se informa del derecho que asiste a los interesados a presentar una reclamación ante la
+      autoridad de control: la Agencia Española de Protección de Datos
+      (<a href="https://www.aepd.es" target="_blank" rel="noopener noreferrer">www.aepd.es</a>).</p>
+
+    <h2>6. Enlaces externos</h2>
+    <p>Como servicio a los visitantes, el SITIO WEB puede incluir hipervínculos a otros sitios que no son
+      operados ni controlados por el responsable. Por ello, no se garantiza ni se asume responsabilidad sobre
+      la licitud, fiabilidad, utilidad, veracidad y actualidad de los contenidos de tales sitios web ni de sus
+      prácticas de privacidad. Antes de proporcionar información personal a sitios ajenos, tenga en cuenta que
+      sus prácticas de privacidad pueden diferir de las nuestras.</p>
+
+    <h2>7. Encargados del tratamiento y servicios de terceros</h2>
+    <p>Para prestar servicios estrictamente necesarios para el funcionamiento del SITIO WEB se utilizan los
+      siguientes prestadores, en calidad de encargados del tratamiento o bajo sus propias condiciones de
+      privacidad:</p>
+    <ul>
+      <li><strong>Alojamiento web:</strong> [Nombre del proveedor de hosting], con quien se ha suscrito el
+        correspondiente contrato de encargo conforme al art. 28 RGPD.</li>
+      <li><strong>Tipografías:</strong> Google Fonts (Google Ireland Ltd.). Al cargar la página, el navegador
+        solicita las fuentes a los servidores de Google, que puede tratar la dirección IP del visitante.
+        Política de privacidad: <a href="https://policies.google.com/privacy" target="_blank"
+          rel="noopener noreferrer">policies.google.com/privacy</a>.</li>
+      <li><strong>Analítica anónima (opcional):</strong> solo si el USUARIO acepta las cookies de análisis en
+        el banner de cookies. Véase la <a href="cookies.html">Política de cookies</a>.</li>
+    </ul>
+    <p>No se ceden datos a otros terceros, salvo obligación legal. Si alguno de los prestadores está ubicado
+      fuera del Espacio Económico Europeo, la transferencia internacional se ampara en garantías adecuadas,
+      como cláusulas contractuales tipo aprobadas por la Comisión Europea o una decisión de adecuación.</p>
+
+    <h2>8. Redes sociales y canales externos</h2>
+    <p>El SITIO WEB enlaza a los perfiles del responsable en GitHub, LinkedIn, X (Twitter) y Telegram. Estos
+      enlaces son meros hipervínculos: el SITIO WEB no integra plugins sociales que transmitan datos de
+      navegación a dichas plataformas. Si el USUARIO accede o interactúa con esos perfiles, el tratamiento de
+      sus datos se regirá por las políticas de privacidad de cada plataforma, cuya consulta se recomienda
+      antes de usarlas.</p>
+
+    <h2>9. Cookies</h2>
+    <p>El uso de cookies en este SITIO WEB se regula en la <a href="cookies.html">Política de cookies</a>,
+      accesible en todo momento desde el pie de página.</p>
+
+    <h2>10. Revocación del consentimiento</h2>
+    <p>De conformidad con la LSSI-CE y el RGPD, el USUARIO puede revocar en cualquier momento el
+      consentimiento prestado, sin efecto retroactivo, enviando un correo electrónico a
+      <a href="mailto:juanka3666@gmail.com">juanka3666@gmail.com</a>. La revocación se hará efectiva en el menor
+      plazo posible y, en todo caso, en un máximo de 48 horas.</p>
+
+    <h2>11. Aceptación y consentimiento</h2>
+    <p>El USUARIO declara haber sido informado de las condiciones sobre protección de datos de carácter
+      personal, aceptando y consintiendo su tratamiento por parte de Juan Carlos López Medina en la forma y
+      para las finalidades indicadas en esta Política de Privacidad y en el <a href="aviso-legal.html">Aviso
+      legal</a>.</p>
+
+    <h2>12. Cambios en la presente Política de Privacidad</h2>
+    <p>El responsable se reserva el derecho a modificar la presente política para adaptarla a novedades
+      legislativas o jurisprudenciales, así como a prácticas del sector. En dichos supuestos, se anunciarán en
+      esta página los cambios introducidos con razonable antelación a su puesta en práctica, indicando la
+      fecha de última actualización.</p>
+  </main>
+
+  <footer class="pie">
+    <span>© <span id="anyo"></span> Juanka Medina · Adra (Almería)</span>
+    <span><a href="aviso-legal.html">Aviso legal</a> · <a href="privacidad.html">Privacidad</a> · <a
+        href="cookies.html">Cookies</a></span>
+  </footer>
+
+  <script>
+    // Año actual en el pie
+    document.getElementById("anyo").textContent = new Date().getFullYear();
+  </script>
+</body>
+
+</html>

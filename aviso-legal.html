@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es" data-tema="noche" data-perfil="hombre">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aviso legal · Juanka Medina</title>
+  <meta name="description" content="Aviso legal y condiciones de uso del sitio web de Juan Carlos López Medina.">
+  <meta name="robots" content="noindex, follow">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet">
+
+  <style>
+    /* Subconjunto del sistema de diseño "Flujo Latente" de la web principal */
+    :root {
+      --amarillo: #F5D90A;
+      --acento: var(--amarillo);
+      --ink: #0A0A0F;
+      --paper: #F4F5F7;
+      --f-display: "Space Grotesk", system-ui, sans-serif;
+      --f-cuerpo: "Inter", system-ui, sans-serif;
+      --r: 16px;
+    }
+
+    /* Acento del perfil por defecto, igual que en la web principal */
+    html[data-perfil="hombre"] { --acento: #4D7CFF; }
+
+    html[data-tema="noche"] {
+      --fondo: var(--ink);
+      --fondo-elev: #14151C;
+      --glass-borde: rgba(255, 255, 255, .09);
+      --texto: #ECECEF;
+      --muted: #9A9AA6;
+      --linea: rgba(255, 255, 255, .10);
+      --acento-texto: var(--acento);
+      color-scheme: dark;
+    }
+
+    html[data-tema="dia"] {
+      --fondo: var(--paper);
+      --fondo-elev: #FFFFFF;
+      --glass-borde: rgba(10, 10, 15, .10);
+      --texto: #14151C;
+      --muted: #585966;
+      --linea: rgba(10, 10, 15, .12);
+      --acento-texto: color-mix(in srgb, var(--acento) 72%, #000);
+      color-scheme: light;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: var(--f-cuerpo);
+      background: var(--fondo);
+      color: var(--texto);
+      line-height: 1.65;
+    }
+
+    .cabecera {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 1.5rem;
+      border-bottom: 1px solid var(--linea);
+    }
+
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      font-family: var(--f-display);
+      font-weight: 700;
+      color: var(--texto);
+      text-decoration: none;
+    }
+
+    .logo__punto {
+      width: .6rem;
+      height: .6rem;
+      border-radius: 50%;
+      background: var(--acento);
+      display: inline-block;
+    }
+
+    .volver {
+      color: var(--acento-texto);
+      text-decoration: none;
+      font-size: .95rem;
+    }
+
+    .volver:hover { text-decoration: underline; }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem 4rem;
+    }
+
+    h1 {
+      font-family: var(--f-display);
+      font-size: clamp(1.8rem, 4vw, 2.4rem);
+      margin-bottom: .5rem;
+    }
+
+    .actualizado {
+      color: var(--muted);
+      font-size: .9rem;
+      margin-bottom: 2.5rem;
+    }
+
+    h2 {
+      font-family: var(--f-display);
+      font-size: 1.25rem;
+      margin: 2.2rem 0 .8rem;
+      padding-top: 1.2rem;
+      border-top: 1px solid var(--linea);
+    }
+
+    p, li { color: var(--texto); margin-bottom: .8rem; }
+    ul, ol { padding-left: 1.4rem; margin-bottom: 1rem; }
+    a { color: var(--acento-texto); }
+    strong { font-weight: 600; }
+
+    .tarjeta {
+      background: var(--fondo-elev);
+      border: 1px solid var(--glass-borde);
+      border-radius: var(--r);
+      padding: 1.2rem 1.4rem;
+      margin: 1rem 0 1.5rem;
+    }
+
+    .tarjeta p { margin-bottom: .35rem; }
+
+    .pie {
+      border-top: 1px solid var(--linea);
+      padding: 1.2rem 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: .8rem 1.5rem;
+      justify-content: space-between;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    .pie a { color: var(--muted); }
+  </style>
+</head>
+
+<body>
+  <header class="cabecera">
+    <a class="logo" href="index.html"><span class="logo__punto"></span> Juanka Medina</a>
+    <a class="volver" href="index.html">← Volver a la web</a>
+  </header>
+
+  <main>
+    <h1>Aviso legal y condiciones de uso</h1>
+    <p class="actualizado">Última actualización: 16/07/2026</p>
+
+    <h2>1. Datos identificativos del titular</h2>
+    <p>En cumplimiento del artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la
+      Información y de Comercio Electrónico (LSSI-CE), se informa de los datos del titular de este sitio web
+      (en adelante, «LA WEB»):</p>
+    <div class="tarjeta">
+      <p><strong>Titular:</strong> Juan Carlos López Medina</p>
+      <p><strong>NIF:</strong> 18109110Z</p>
+      <p><strong>Domicilio:</strong> Adra (Almería), C.P. 04770, España</p>
+      <p><strong>Correo electrónico:</strong> <a href="mailto:juanka3666@gmail.com">juanka3666@gmail.com</a></p>
+    </div>
+
+    <h2>2. Objeto y condición de usuario</h2>
+    <p>El acceso y/o uso de LA WEB atribuye la condición de USUARIO, que acepta, desde dicho acceso y/o uso,
+      las presentes condiciones. El mero acceso no implica el inicio de relación laboral, comercial o
+      contractual alguna entre el USUARIO y el titular, salvo aceptación expresa de condiciones específicas.</p>
+
+    <h2>3. Uso del sitio web</h2>
+    <p>LA WEB facilita el acceso a información, contenidos y servicios titularidad de Juan Carlos López Medina
+      o de terceros licenciantes. El USUARIO se compromete a hacer un uso adecuado de los mismos y, con
+      carácter enunciativo pero no limitativo, a no emplearlos para:</p>
+    <ol type="a">
+      <li>Realizar actividades ilícitas, ilegales o contrarias a la buena fe y al orden público.</li>
+      <li>Difundir contenidos de carácter racista, xenófobo, pornográfico ilegal, de apología del terrorismo
+        o atentatorios contra los derechos humanos.</li>
+      <li>Provocar daños en los sistemas físicos o lógicos de LA WEB, de sus proveedores o de terceros,
+        incluida la introducción de virus informáticos o cualquier otro sistema dañino.</li>
+      <li>Intentar acceder, utilizar o manipular datos o cuentas de otros usuarios sin autorización.</li>
+    </ol>
+
+    <h2>4. Propiedad intelectual e industrial</h2>
+    <p>Juan Carlos López Medina es titular, por sí mismo o mediante las correspondientes licencias, de todos
+      los derechos de propiedad intelectual e industrial de LA WEB y de los elementos contenidos en la misma
+      (textos, imágenes, vídeos, software, marcas, logotipos, diseño y estructura, entre otros).</p>
+    <p>Quedan expresamente prohibidas la reproducción, distribución y comunicación pública, incluida su
+      modalidad de puesta a disposición, de la totalidad o parte de los contenidos de LA WEB con fines
+      comerciales, en cualquier soporte y por cualquier medio técnico, sin la autorización expresa y por
+      escrito del titular.</p>
+
+    <h2>5. Exclusión de garantías y responsabilidad</h2>
+    <p>El titular no se hace responsable, en ningún caso, de los daños y perjuicios de cualquier naturaleza
+      que pudieran derivarse de: errores u omisiones en los contenidos, falta de disponibilidad de LA WEB o
+      transmisión de virus o programas maliciosos, a pesar de haber adoptado las medidas tecnológicas
+      razonables para evitarlo.</p>
+    <p>LA WEB puede contener enlaces a sitios de terceros. El titular no ejerce control alguno sobre dichos
+      sitios ni asume responsabilidad por sus contenidos.</p>
+
+    <h2>6. Derecho de exclusión</h2>
+    <p>El titular se reserva el derecho a denegar o retirar el acceso a LA WEB y/o a los servicios ofrecidos,
+      sin necesidad de preaviso, a instancia propia o de un tercero, a aquellos usuarios que incumplan las
+      presentes condiciones de uso.</p>
+
+    <h2>7. Reclamaciones</h2>
+    <p>El USUARIO puede dirigir cualquier reclamación o consulta relacionada con LA WEB al correo electrónico
+      indicado en el apartado 1. Se atenderán en el menor plazo posible y, en todo caso, dentro de los plazos
+      legalmente establecidos.</p>
+
+    <h2>8. Protección de datos</h2>
+    <p>El tratamiento de los datos personales de los usuarios se rige por lo dispuesto en la
+      <a href="privacidad.html">Política de privacidad</a>, accesible en este sitio web.</p>
+
+    <h2>9. Modificaciones</h2>
+    <p>El titular se reserva el derecho de efectuar, sin previo aviso, las modificaciones que considere
+      oportunas en LA WEB y en el presente aviso legal, siendo aplicable la versión publicada en cada
+      momento.</p>
+
+    <h2>10. Legislación aplicable y jurisdicción</h2>
+    <p>La relación entre Juan Carlos López Medina y el USUARIO se rige por la legislación española vigente.
+      Para la resolución de cuantas controversias pudieran derivarse del acceso o uso de LA WEB, las partes
+      se someten a los Juzgados y Tribunales de Almería, salvo que la normativa de protección de consumidores
+      y usuarios establezca un fuero imperativo diferente, en cuyo caso será de aplicación este último.</p>
+  </main>
+
+  <footer class="pie">
+    <span>© <span id="anyo"></span> Juanka Medina · Adra (Almería)</span>
+    <span><a href="aviso-legal.html">Aviso legal</a> · <a href="privacidad.html">Privacidad</a> · <a href="cookies.html">Cookies</a></span>
+  </footer>
+
+  <script>
+    // Año actual en el pie
+    document.getElementById("anyo").textContent = new Date().getFullYear();
+  </script>
+</body>
+
+</html>
